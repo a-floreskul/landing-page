@@ -1,0 +1,48 @@
+.menu {
+  box-sizing: border-box;
+  background-color: #C2C2C2;
+
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  height: 100dvh;
+  overflow: hidden;
+
+  font-weight: 600;
+  text-transform: uppercase;
+
+  &__top {
+    margin-bottom: 24px;
+  }
+
+  &__nav {
+    margin-bottom: 40px;
+  }
+
+  &__phone-number {
+    color: $menu-item-color;
+    text-decoration: none;
+    display: block;
+
+    font-size: 16px;
+    line-height: 27px;
+
+    margin-bottom: 16px;
+  }
+
+  &__book-a-test-ride {
+    color: $menu-item-color;
+    text-decoration: none;
+    display: block;
+
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 2px;
+
+    padding-bottom: 7px;
+    border-bottom: 1px solid $menu-item-color;
+    width: fit-content;
+  }
+}
+
+
